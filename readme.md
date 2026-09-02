@@ -10,4 +10,4 @@
 
 ## Hasil Screenshot
 
-![Hasil Screenshot](C:\Users\adity\AndroidStudioProjects\Tugas1\app\src\main\res\drawable\ss.png)
+![Hasil Screenshot](app/src/main/res/drawable/ss.png)
